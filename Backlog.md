@@ -13,6 +13,8 @@
 
 ## Sprint Backlog 
 ### Feb 4 - Feb 14
-1. ERD Diagram - [ERD Issues](../issues?q=label%3A"ERD")
+|No| Sprint Backlog | All Related Issues | Who |
+|---| ----------- | ----------- | ----------- |
+|1. | ERD Diagram | [ERD Issues](../issues?q=label%3A"ERD") | Everyone |
 2.
 3.
