@@ -10,11 +10,12 @@
 4. Design/Code Backend with C#
 5. Design/Code Frontend(User Interface with HTML/CSS/JS)
 
+***
 
 ## Sprint Backlog 
 ### Feb 4 - Feb 14
 |No| Sprint Backlog | All Related Issues | Who |
 |---| ----------- | ----------- | ----------- |
-|1. | ERD Diagram | [ERD Issues](../issues?q=label%3A"ERD") | Everyone |
+|1. | ERD Diagram | [ERD](../issues?q=label%3A"ERD") | Everyone |
 2.
 3.
