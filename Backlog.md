@@ -1,13 +1,18 @@
 ## Product Backlog
-1. ERD Diagram
-2. Mock Data Creation
-3. Prototyping User Interface 
+|No| Project Backlog | Priority(10) | Difficulty (10) | Start Bid
+|1.| ----------- | ----------- | ----------- | --------- |
+|2.| ERD Diagram | 10 | 5 | 15 |
+|3.| Mock Data Creation | 8 | 3 | 11 | 
+|4.| Authentication | 7 | 8 | 15 | 
+|5.| Prototyping User Interface | 8 | 3 | 11 | 
+|5.| GUI | 8 | 3 | 11 | 
+5.  
 4. Design/Code Backend with C#
 5. Design/Code Frontend(User Interface with HTML/CSS/JS)
 
 
 ## Sprint Backlog 
 ### Feb 4 - Feb 14
-1. ERD Diagram
+1. ERD Diagram 
 2.
 3.
