@@ -1,10 +1,10 @@
 ## Product Backlog
-|No| Project Backlog | Priority(10) | Difficulty (10) | Start Bid
-|1.| ----------- | ----------- | ----------- | --------- |
-|2.| ERD Diagram | 10 | 5 | 15 |
-|3.| Mock Data Creation | 8 | 3 | 11 | 
-|4.| Authentication | 7 | 8 | 15 | 
-|5.| Prototyping User Interface | 8 | 3 | 11 | 
+|No| Project Backlog | Priority(10) | Difficulty (10) | Start Bid |
+|---| ----------- | ----------- | ----------- | --------- |
+|1.| ERD Diagram | 10 | 5 | 15 |
+|2.| Mock Data Creation | 8 | 3 | 11 | 
+|3.| Authentication | 7 | 8 | 15 | 
+|4.| Prototyping User Interface | 8 | 3 | 11 | 
 |5.| GUI | 8 | 3 | 11 | 
 5.  
 4. Design/Code Backend with C#
