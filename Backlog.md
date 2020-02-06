@@ -16,8 +16,8 @@
 
 ## Sprint Backlog 1
 ### Feb 4 - Feb 11
-|No| Sprint Backlog | All Related Issues | Sub-Categories  | Who | Completed |
+|No| Sprint Backlog | Sub-Categories | All Related Issues | Who | Completed |
 |---| --| ----------- | ----------- | ----------- | ---- |
 |1. |   |ERD Diagram | [ERD](../issues?q=label%3A"ERD") | Everyone |
-| | | a. | Create Salary related tables(5 tables total) | @Yohannes, @Zele123 |
+| | a. | Create Salary related tables(5 tables total) | | @Yohannes, @Zele123 | | - [ ]|
 |2.| Prototyping/Design User Interface | [UI] (../issues?q=label%3A"UI") | [@Asutosh](https://github.com/raswa634), [@ThauTran](https://github.com/ThauTran)  |
