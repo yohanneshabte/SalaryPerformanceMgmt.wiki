@@ -1,15 +1,15 @@
 ## Product Backlog
-|No| Project Backlog | Priority(10) | Difficulty (10) | Start Bid |
-|---| ----------- | ----------- | ----------- | --------- |
-|1.| ERD Diagram | 10 | 5 | 15 |
-|2.| Mock Data Creation | 8 | 3 | 11 | 
-|3.| Authentication | 7 | 8 | 15 | 
-|4.| Prototyping/Design User Interface | 7 | 3 | 10 | 
-|5.| Code GUI Frontend(User Interface with HTML/CSS/JS)| 8 | 8 | 16 |
-|6.| Design UML | 7 | 5 | 12 |   
-|7.| Design/Code Backend with C# | 6 | 9 | 15 |
-|8.| Percentage - Overall + Min/Max |  |  |  |  
-|9.| Azure/IIS | 4 | 8 | 16 |  
+|No| Project Backlog                      | Priority(10)     | Difficulty (10) | Start Bid |
+|--| -----------                          | -----------      | -----------     | --------- |
+|1.| ERD Diagram                          | 10               | 5               | 15        |
+|2.| Mock Data Creation                   | 8                | 3               | 11        | 
+|3.| Authentication                       | 7                | 8               | 15        | 
+|4.| Prototyping/Design UI                | 7                | 3               | 10        | 
+|5.| Code GUI Frontend(UI with HTML/CSS)  | 8                | 8               | 16        |
+|6.| Design UML                           | 7                | 5               | 12        |   
+|7.| Design/Code Backend with C#          | 6                | 9               | 15        |
+|8.| Percentage - Overall + Min/Max       |                  |                 |           |  
+|9.| Deployment Azure/IIS                 | 4                | 8               | 16        |  
 
 ***
 
@@ -18,4 +18,4 @@
 |No| Sprint Backlog | All Related Issues | Who |
 |---| ----------- | ----------- | ----------- |
 |1. | ERD Diagram | [ERD](../issues?q=label%3A"ERD") | Everyone |
-|4.| Prototyping/Design User Interface | [UI](../issues?q=label%3A"UI") | [@Asutosh](https://github.com/raswa634), [@ThauTran](https://github.com/ThauTran)  |
+|2.| Prototyping/Design User Interface | [UI](../issues?q=label%3A"UI") | [@Asutosh](https://github.com/raswa634), [@ThauTran](https://github.com/ThauTran)  |
