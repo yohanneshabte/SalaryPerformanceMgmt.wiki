@@ -3,13 +3,14 @@
 |--| -----------                          | -----------      | -----------     | --------- |
 |1.| ERD Diagram                          | 10               | 5               | 15        |
 |2.| Mock Data Creation                   | 8                | 3               | 11        | 
-|3.| Authentication                       | 7                | 8               | 15        | 
-|4.| Prototyping/Design UI                | 7                | 3               | 10        | 
-|5.| Code GUI Frontend(UI with HTML/CSS)  | 8                | 8               | 16        |
-|6.| Design UML                           | 7                | 5               | 12        |   
-|7.| Design/Code Backend with C#          | 6                | 9               | 15        |
-|8.| Percentage - Overall + Min/Max       |                  |                 |           |  
-|9.| Deployment Azure/IIS                 | 4                | 8               | 16        |  
+|3.| Database Design(MS SQL)              | 8                | 3               | 11        | 
+|4.| Authentication                       | 7                | 8               | 15        | 
+|5.| Prototyping/Design UI                | 7                | 3               | 10        | 
+|6.| Code GUI Frontend(UI with HTML/CSS)  | 8                | 8               | 16        |
+|7.| Design UML                           | 7                | 5               | 12        |   
+|8.| Design/Code Backend with C#          | 6                | 9               | 15        |
+|9.| Percentage - Overall + Min/Max       |                  |                 |           |  
+|10.| Deployment Azure/IIS                | 4                | 8               | 16        |  
 
 ***
 
