@@ -18,4 +18,4 @@
 |No| Sprint Backlog | All Related Issues | Who |
 |---| ----------- | ----------- | ----------- |
 |1. | ERD Diagram | [ERD](../issues?q=label%3A"ERD") | Everyone |
-|4.| Prototyping/Design User Interface | [UI](../issues?q=label%3A"UI") | [@Asutosh](https://github.com/raswa634),[@ThauTran](https://github.com/ThauTran)  |
+|4.| Prototyping/Design User Interface | [UI](../issues?q=label%3A"UI") | [@Asutosh](https://github.com/raswa634), [@ThauTran](https://github.com/ThauTran)  |
