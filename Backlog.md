@@ -4,19 +4,18 @@
 |1.| ERD Diagram | 10 | 5 | 15 |
 |2.| Mock Data Creation | 8 | 3 | 11 | 
 |3.| Authentication | 7 | 8 | 15 | 
-|4.| Prototyping User Interface | 7 | 3 | 10 | 
-|5.| GUI | 8 | 8 | 16 |   
-|6.| Design/Code Backend with C#
-|7.| GUI | 8 | 8 | 16 |  
-|8.| Azure/IIS | 4 | 8 | 16 |  
-5. Design/Code Frontend(User Interface with HTML/CSS/JS)
+|4.| Prototyping/Design User Interface | 7 | 3 | 10 | 
+|5.| Code GUI Frontend(User Interface with HTML/CSS/JS)| 8 | 8 | 16 |
+|6.| Design UML | 7 | 5 | 12 |   
+|7.| Design/Code Backend with C# | 6 | 9 | 15 |
+|8.| Percentage - Overall + Min/Max |  |  |  |  
+|9.| Azure/IIS | 4 | 8 | 16 |  
 
 ***
 
-## Sprint Backlog 
-### Feb 4 - Feb 14
+## Sprint Backlog 1
+### Feb 4 - Feb 11
 |No| Sprint Backlog | All Related Issues | Who |
 |---| ----------- | ----------- | ----------- |
 |1. | ERD Diagram | [ERD](../issues?q=label%3A"ERD") | Everyone |
-2.
-3.
+|4.| Prototyping/Design User Interface | [UI](../issues?q=label%3A"UI") | [@Asutosh](https://github.com/raswa634),[@ThauTran](https://github.com/ThauTran)  |
