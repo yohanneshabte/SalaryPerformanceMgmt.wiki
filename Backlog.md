@@ -1,11 +1,12 @@
 ## Product Backlog
-|No| Project Backlog                      | Priority(10)     | Difficulty (10) | Start Bid |
+Current Project Difficulty Assumption:
+|No| Project Backlog                      | Priority(10)     | Difficulty      | Start Bid |
 |--| -----------                          | -----------      | -----------     | --------- |
-|1.| ERD Diagram                          | 10               | 5               | 15        |
-|2.| Mock Data Creation                   | 8                | 3               | 11        | 
-|3.| Database Design(MS SQL)              | 8                | 3               | 11        | 
+|1.| ERD Diagram                          | 10               | 3000            | 15        |
+|2.| Mock Data Creation                   | 8                | 500             | 11        | 
+|3.| Database Design(MS SQL)              | 8                | 9000            | 11        | 
 |4.| Authentication                       | 7                | 8               | 15        | 
-|5.| Prototyping/Design UI                | 7                | 3               | 10        | 
+|5.| Prototyping/Design UI                | 7                | 7000            | 10        | 
 |6.| Code GUI Frontend(UI with HTML/CSS)  | 8                | 8               | 16        |
 |7.| Design UML                           | 7                | 5               | 12        |   
 |8.| Design/Code Backend with C#          | 6                | 9               | 15        |
@@ -14,7 +15,7 @@
 
 ***
 
-## Sprint Backlog 1
+## Sprint Backlog 1 -
 ### Feb 4 - Feb 11
 |No| Sprint Backlog | Sub-Categories | All Related Issues | Who | Completed |
 |---| --| ----------- | ----------- | ----------- | ---- |
