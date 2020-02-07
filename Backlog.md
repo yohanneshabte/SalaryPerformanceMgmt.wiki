@@ -14,7 +14,7 @@
 
 ***
 
-## Sprint Backlog 1 -
+## Sprint Backlog 1 
 ### Feb 4 - Feb 11
 |No| Sprint Backlog                        | All Related Issues                     | Who | Completed |
 |--| --                                    |  -----------                           | ----------- | ---- |
