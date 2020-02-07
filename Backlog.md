@@ -1,24 +1,25 @@
 ## Product Backlog
-Current Project Difficulty Assumption:
-|No| Project Backlog                      | Priority(10)     | Difficulty      | Start Bid |
-|--| -----------                          | -----------      | -----------     | --------- |
-|1.| ERD Diagram                          | 10               | 3000            | 15        |
-|2.| Mock Data Creation                   | 8                | 500             | 11        | 
-|3.| Database Design(MS SQL)              | 8                | 9000            | 11        | 
-|4.| Authentication                       | 7                | 8               | 15        | 
-|5.| Prototyping/Design UI                | 7                | 7000            | 10        | 
-|6.| Code GUI Frontend(UI with HTML/CSS)  | 8                | 8               | 16        |
-|7.| Design UML                           | 7                | 5               | 12        |   
-|8.| Design/Code Backend with C#          | 6                | 9               | 15        |
-|9.| Percentage - Overall + Min/Max       |                  |                 |           |  
-|10.| Deployment Azure/IIS                | 4                | 8               | 16        |  
+|No| Project Backlog                      | Priority(10)     | Difficulty      |
+|--| -----------                          | -----------      | -----------     | 
+|1.| ERD Diagram                          | 10               | 3000            | 
+|2.| Mock Data Creation                   | 8                | 500             | 
+|3.| Database Design(MS SQL)              | 8                | 9000            | 
+|4.| Authentication/Security              | 7                | 5000            | 
+|5.| Prototyping/Design UI                | 10               | 7000            | 
+|6.| Code GUI Frontend(HTML/CSS/JS)       | 8                | 15000           | 
+|7.| Design UML                           | 9                | 3000            |   
+|8.| Design/Code Backend with C#          | 6                | 25000           | 
+|9.| Code Testing and Review              | 8                | 4500            |   
+|10.| Deployment Azure/IIS                | 4                | 1000            |   
 
 ***
 
 ## Sprint Backlog 1 -
 ### Feb 4 - Feb 11
-|No| Sprint Backlog | Sub-Categories | All Related Issues | Who | Completed |
-|---| --| ----------- | ----------- | ----------- | ---- |
-|1. |   |ERD Diagram | [ERD](../issues?q=label%3A"ERD") | Everyone |
-| | a. | Create Salary related tables(5 tables total) | | @Yohannes, @Zele123 | | - [ ]|
-|2.| Prototyping/Design User Interface | [UI] (../issues?q=label%3A"UI") | [@Asutosh](https://github.com/raswa634), [@ThauTran](https://github.com/ThauTran)  |
+|No| Sprint Backlog                        | All Related Issues                     | Who | Completed |
+|--| --                                    |  -----------                           | ----------- | ---- |
+|1.|ERD Diagram                            | [ERD](../issues?q=label%3A"ERD")       | [Zelalem](https://github.com/zele123) |  No   |
+|2.|Prototyping/Design UI                  | [GUI](../issues?q=label%3A"GUI") | [Thau Tran](https://github.com/ThauTran)  |  No   |
+|3.|Design UML                             | [UML](../issues?q=label%3A"UML") | [Evan](https://github.com/Evan-Sack) |  No   |
+|4.|Code GUI Frontend(UI with HTML/CSS)    | [GUI](../issues?q=label%3A"GUI") | [Asutosh](https://github.com/raswa634) |  No   |
+|5.|Database Design(MS SQL)                | [DB](../issues?q=label%3A"DB") | [Michael](https://github.com/Mikehira), [Yohannes](https://github.com/yohanneshabte) |  No   |
