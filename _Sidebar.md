@@ -6,3 +6,4 @@
 #### [SQLDBM | ERD(_New_)](https://app.sqldbm.com/SQLServer/Edit/p97572/#)
 #### [Lucidchart | UML](https://www.lucidchart.com/documents/edit/60da6a3d-370d-44e1-9db4-a642eaa45303/m2xvqly8f~BP)
 #### [Figma | UI design](https://www.figma.com/file/0Iqwu3bfB6pPAsqiq6nYY8/SalaryPerformanceMgmt?node-id=0%3A1)
+#### [UX Pin | UI design]()
