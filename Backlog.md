@@ -18,8 +18,33 @@
 ### Feb 4 - Feb 11
 |No| Sprint Backlog                        | All Related Issues                     | Who | Completed |
 |--| --                                    |  -----------                           | ----------- | ---- |
-|1.|ERD Diagram                            | [ERD](../issues?q=label%3A"ERD")       | [Zelalem](https://github.com/zele123) |  No   |
-|2.|Prototyping/Design UI                  | [GUI](../issues?q=label%3A"GUI") | [Thau Tran](https://github.com/ThauTran)  |  No   |
-|3.|Design UML                             | [UML](../issues?q=label%3A"UML") | [Evan](https://github.com/Evan-Sack) |  No   |
-|4.|Code GUI Frontend(UI with HTML/CSS)    | [GUI](../issues?q=label%3A"GUI") | [Asutosh](https://github.com/raswa634) |  No   |
-|5.|Database Design(MS SQL)                | [DB](../issues?q=label%3A"DB") | [Michael](https://github.com/Mikehira), [Yohannes](https://github.com/yohanneshabte) |  No   |
+|1.|ERD Diagram                            | [ERD](../issues?q=label%3A"ERD")       | [Zelalem](https://github.com/zele123) |  Yes   |
+|2.|Prototyping/Design UI                  | [GUI](../issues?q=label%3A"GUI") | [Thau Tran](https://github.com/ThauTran)  |  Yes   |
+|3.|Design UML                             | [UML](../issues?q=label%3A"UML") | [Evan](https://github.com/Evan-Sack) |  Yes   |
+|4.|Code GUI Frontend(UI with HTML/CSS)    | [GUI](../issues?q=label%3A"GUI") | [Asutosh](https://github.com/raswa634) |  Yes   |
+|5.|Database Design(MS SQL)                | [DB](../issues?q=label%3A"DB") | [Michael](https://github.com/Mikehira), [Yohannes](https://github.com/yohanneshabte) |  Yes   |
+
+
+## Sprint Backlog 2 
+### Feb 15 - Feb 27
+|No| Sprint Backlog                        | All Related Issues                     | Who | Completed |
+|--| --                                    |  -----------                           | ----------- | ---- |
+|1.|Developing Backend Framework And improving ERD  | [ERD](../issues?q=label%3A"ERD")       | [Zelalem](https://github.com/zele123) |  Yes   |
+|2.|Design GUI on UXPIN - Improving the last GUI  | [GUI](../issues?q=label%3A"GUI") | [Thau Tran](https://github.com/ThauTran)  |  Yes   |
+|3.|Working on errors and updating class diagram  | [UML](../issues?q=label%3A"UML") | [Evan](https://github.com/Evan-Sack) |  Yes   |
+|4.| Developing Frontend Framework(signin) | [GUI](../issues?q=label%3A"GUI") | [Asutosh](https://github.com/raswa634) |  Yes   |
+|5.| Mock data and updating database with improved ERD  | [DB](../issues?q=label%3A"DB") | [Michael](https://github.com/Mikehira) |  Yes   |
+|6.|Create frontend components using Vue | [GUI](../issues?q=label%3A"GUI") | [Yohannes](https://github.com/yohanneshabte) |  Yes   |
+
+
+
+## Sprint Backlog 3 (Current)
+### Feb 28 - Mar 5
+|No| Sprint Backlog                        | All Related Issues                     | Who | Completed |
+|--| --                                    |  -----------                           | ----------- | ---- |
+|1.|    Setup Controller for REST API      | [BackEnd](../issues?q=label%3A"Backend+C%23")       | [Zelalem](https://github.com/zele123) |  No   |
+|2.|                  | [GUI](../issues?q=label%3A"GUI") | [Thau Tran](https://github.com/ThauTran)  |  No   |
+|3.|  Work on DTOs  | [BackEnd](../issues?q=label%3A"Backend+C%23") | [Evan](https://github.com/Evan-Sack) |  No   |
+|4.|   | [GUI](../issues?q=label%3A"GUI") | [Asutosh](https://github.com/raswa634) |  No   |
+|5.| Setup Models | [BackEnd](../issues?q=label%3A"Backend+C%23")  | [Michael](https://github.com/Mikehira) |  No   |
+|6.|Code Employee page and Setup Router | [DB](../issues?q=label%3A"DB") | [Yohannes](https://github.com/yohanneshabte) |  No   |
